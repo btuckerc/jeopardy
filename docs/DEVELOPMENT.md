@@ -186,7 +186,7 @@ The project includes a backup script for creating point-in-time snapshots of the
 ./scripts/backup-database.sh --keep 5
 ```
 
-Backups are saved to `backups/trivrdy_backup_YYYYMMDD_HHMMSS.sql` with:
+Backups are saved to `backups/trivrdy_backup_YYYYMMDD_HHMMSS.sql.gz` with:
 - Full schema (tables, indexes, constraints)
 - All data
 - `--clean --if-exists` flags for safe restores
@@ -231,10 +231,10 @@ tail -f backups/launchd-stdout.log
 
 ```bash
 # Restore from a backup file (container must be running)
-docker exec -i jeopardy-db-1 psql -U trivrdy -d trivrdy < backups/trivrdy_backup_YYYYMMDD_HHMMSS.sql
+gunzip -c backups/trivrdy_backup_YYYYMMDD_HHMMSS.sql.gz | docker exec -i jeopardy-db-1 psql -U trivrdy -d trivrdy
 
 # Example with a specific backup
-docker exec -i jeopardy-db-1 psql -U trivrdy -d trivrdy < backups/trivrdy_backup_20260204_075652.sql
+gunzip -c backups/trivrdy_backup_20260204_075652.sql.gz | docker exec -i jeopardy-db-1 psql -U trivrdy -d trivrdy
 ```
 
 After restoring:
@@ -244,7 +244,7 @@ After restoring:
 #### Backup File Location
 
 Backups are stored in the `backups/` directory (git-ignored). The backup script creates:
-- `trivrdy_backup_YYYYMMDD_HHMMSS.sql` - The database dump
+- `trivrdy_backup_YYYYMMDD_HHMMSS.sql.gz` - The database dump
 - `backup.log` - Backup operation logs
 
 ## Vector Embeddings
