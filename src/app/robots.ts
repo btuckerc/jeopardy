@@ -9,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         rules: [
             {
                 userAgent: '*',
-                allow: ['/'],
+                allow: ['/', '/api/og'],
                 disallow: [
                     '/api/',
                     '/admin/',
@@ -17,6 +17,7 @@ export default function robots(): MetadataRoute.Robots {
                     '/sign-in/',
                     '/sign-up/',
                     '/game/*/',
+                    '/play/',
                     '/stats',
                 ],
             },

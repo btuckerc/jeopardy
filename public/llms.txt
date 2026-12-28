@@ -1,0 +1,11 @@
+# trivrdy
+
+> Free, independent Jeopardy-style trivia practice with original clues. Guests can try a game or a question. Sign in to track progress.
+
+## How to study
+
+- [Practice](https://trivrdy.com/practice): Pick a category, a round or a harder set of clues.
+- [Study guide](https://trivrdy.com/jeopardy-study-guide): Plan a routine and review misses.
+- [Daily challenge](https://trivrdy.com/daily-challenge): Try the shared daily clue.
+- [Help](https://trivrdy.com/help): Check clue provenance, account features and how to dispute a ruling.
+- [Privacy](https://trivrdy.com/privacy): Learn how account and gameplay data are used.

@@ -6,7 +6,9 @@
 [![Prisma](https://img.shields.io/badge/Prisma-ORM-2D3748)](https://www.prisma.io/)
 [![pgvector](https://img.shields.io/badge/pgvector-Embeddings-orange)](https://github.com/pgvector/pgvector)
 
-trivrdy is a modern, interactive Jeopardy study platform that helps you improve your trivia knowledge through authentic Jeopardy questions. Study at your own pace or challenge yourself with full game simulations.
+Practice original trivia clues by category or round, play a full board, or take the daily challenge. trivrdy is a free, independent Jeopardy-style study game.
+
+[Practice](https://trivrdy.com/practice) · [Daily challenge](https://trivrdy.com/daily-challenge) · [Help](https://trivrdy.com/help) · [Question selection policy](src/lib/question-policy.ts)
 
 ## 🚀 Quick Start
 
@@ -289,7 +291,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🙏 Acknowledgments
 
-- Built with data from J! Archive
+- Legacy imports used J! Archive. Public play defaults to published original questions.
 - Special thanks to the Jeopardy community
 - Inspired by the classic game show format
 
