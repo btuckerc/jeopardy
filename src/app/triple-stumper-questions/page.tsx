@@ -5,20 +5,20 @@ import { PageHeader } from '@/components/PageHeader'
 
 export const metadata: Metadata = {
     title: 'Triple Stumper Questions | Hard Jeopardy Clues to Practice - trivrdy',
-    description: 'Practice triple stumper questions from Jeopardy history. Use harder clues that every original contestant missed to reveal weak spots and improve advanced trivia recall.',
+    description: 'Use trivrdy’s Triple Stumpers mode to practice harder original clues and find topics to review.',
     alternates: {
         canonical: 'https://trivrdy.com/triple-stumper-questions',
     },
     openGraph: {
         title: 'Triple Stumper Questions | Hard Jeopardy Clues to Practice - trivrdy',
-        description: 'Study hard Jeopardy clues that stumped every contestant and use them as advanced practice.',
+        description: 'Use trivrdy’s Triple Stumpers mode to practice harder original clues and find topics to review.',
         url: 'https://trivrdy.com/triple-stumper-questions',
         type: 'article',
     },
     twitter: {
         card: 'summary_large_image',
         title: 'Triple Stumper Questions | Hard Jeopardy Clues to Practice - trivrdy',
-        description: 'Study hard Jeopardy clues that stumped every contestant and use them as advanced practice.',
+        description: 'Use trivrdy’s Triple Stumpers mode to practice harder original clues and find topics to review.',
     },
 }
 
@@ -28,7 +28,7 @@ export default function TripleStumperQuestionsPage() {
             <PageHeader
                 kicker="Advanced Study"
                 title="Why triple stumper questions are useful for serious Jeopardy practice"
-                subtitle="Triple stumpers are clues that all three contestants missed on the original show. They surface harder categories, obscure facts, and clue wording that expose weak spots."
+                subtitle="On TV, a triple stumper is a clue all three contestants miss. In trivrdy, Triple Stumpers is a set of harder original clues. They surface harder categories, obscure facts, and clue wording that expose weak spots."
             />
 
             <section className="grid gap-6 md:grid-cols-3">

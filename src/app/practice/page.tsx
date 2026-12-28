@@ -29,7 +29,7 @@ const practiceFaqSchema = {
             name: 'What are triple stumpers?',
             acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Triple stumpers are clues that none of the original contestants answered correctly. They are useful for advanced training because they surface harder clues and reveal gaps in category knowledge.',
+                text: 'On TV, a triple stumper is a clue all three contestants miss. Here the label marks a harder practice set. They are useful for advanced training because they surface harder clues and reveal gaps in category knowledge.',
             },
         },
     ],
@@ -42,7 +42,7 @@ export default function PracticeLanding() {
                 <PageHeader
                     kicker="Study"
                     title="Study Mode"
-                    subtitle="Practice real Jeopardy clues by category, by round, or with the hardest triple stumpers. Study mode still counts toward your stats and streaks."
+                    subtitle="Practice original trivia clues by category, by round, or with the hardest triple stumpers. Study mode still counts toward your stats and streaks."
                 />
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -108,7 +108,7 @@ export default function PracticeLanding() {
                             <h2 className="text-xl sm:text-2xl font-bold">Triple Stumpers</h2>
                         </div>
                         <p className="text-amber-50 text-base leading-relaxed flex-1">
-                            Challenge yourself with questions that stumped all three original Jeopardy! contestants.
+                            Try a harder set of original clues and review the ones you miss.
                         </p>
                         <div className="mt-6 flex items-center text-white font-semibold text-sm">
                             <span>Get Started</span>
@@ -132,7 +132,7 @@ export default function PracticeLanding() {
                         when you want hard questions that expose gaps quickly.
                     </p>
                     <p className="mt-4 text-gray-700 leading-7">
-                        trivrdy is built around authentic historical clues, so you can use it like flashcards, like a trivia workout, or
+                        trivrdy is built around original clues, so you can use it like flashcards, like a trivia workout, or
                         like a lightweight study guide before a quiz bowl event, pub trivia night, or your next Jeopardy audition practice session.
                     </p>
                 </div>

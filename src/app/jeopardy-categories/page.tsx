@@ -5,20 +5,20 @@ import { PageHeader } from '@/components/PageHeader'
 
 export const metadata: Metadata = {
     title: 'Jeopardy Categories to Study | History, Science, Geography, More - trivrdy',
-    description: 'Study common Jeopardy categories and practice real clues by topic. Use category practice to improve weak areas like history, science, literature, geography, and entertainment.',
+    description: 'Study common Jeopardy categories and practice original trivia clues by topic. Use category practice to improve weak areas like history, science, literature, geography, and entertainment.',
     alternates: {
         canonical: 'https://trivrdy.com/jeopardy-categories',
     },
     openGraph: {
         title: 'Jeopardy Categories to Study | History, Science, Geography, More - trivrdy',
-        description: 'Practice real Jeopardy clues by category and build a smarter topic-by-topic study plan.',
+        description: 'Practice original trivia clues by category and build a smarter topic-by-topic study plan.',
         url: 'https://trivrdy.com/jeopardy-categories',
         type: 'article',
     },
     twitter: {
         card: 'summary_large_image',
         title: 'Jeopardy Categories to Study | History, Science, Geography, More - trivrdy',
-        description: 'Practice real Jeopardy clues by category and build a smarter topic-by-topic study plan.',
+        description: 'Practice original trivia clues by category and build a smarter topic-by-topic study plan.',
     },
 }
 

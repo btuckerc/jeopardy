@@ -193,7 +193,7 @@ export default async function Home() {
                         </span>
                     </h1>
                     <p className="mt-3 max-w-xl mx-auto text-base sm:text-lg text-slate-600 leading-relaxed">
-                        Practice with real Jeopardy questions, see how you stack up, and get better over time.
+                        Study original clues by topic, play a Jeopardy-style board or try today’s challenge.
                     </p>
 
                     {/* Quick stats */}
@@ -202,7 +202,7 @@ export default async function Home() {
                             <svg className="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                             </svg>
-                            <span>12,000+ Questions</span>
+                            <span>Original clues</span>
                         </div>
                         <div className="flex items-center gap-1.5">
                             <svg className="w-5 h-5 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">

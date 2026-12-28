@@ -126,7 +126,7 @@ export default function HomepageClient({ user, mode }: HomepageClientProps) {
                         </div>
                         <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">Random Jeopardy Game</h2>
                         <p className="text-purple-100 text-base md:text-lg">
-                            Jump into a randomly generated game with authentic categories and competitive scoring
+                            Jump into a randomly generated game with original clues and competitive scoring
                         </p>
                     </div>
 

@@ -23,14 +23,16 @@ export const viewport = {
     interactiveWidget: 'resizes-content',
 }
 
+const description = 'Practice original trivia clues by category or round, play a full board, or take the daily challenge. trivrdy is a free, independent Jeopardy-style study game.'
+
 export const metadata = {
     metadataBase: new URL(
         process.env.NODE_ENV === 'production'
             ? 'https://trivrdy.com'
             : 'http://localhost:3000'
     ),
-    title: 'Play Jeopardy Free | Trivia Practice Game - trivrdy',
-    description: 'Master Jeopardy with 12,000+ real questions. Free online trivia practice with flashcards, game modes, and leaderboards. Study smart, compete globally, track your progress.',
+    title: 'Free Jeopardy-Style Trivia Practice - trivrdy',
+    description,
     keywords: 'jeopardy practice, free jeopardy game, trivia questions, study jeopardy, online trivia game, jeopardy simulator, practice trivia, quiz game, knowledge quiz, trivrdy, jeopardy study tool, trivia flashcards, game show practice, learn trivia',
     authors: [{ name: 'Tucker Craig', url: 'https://btuckerc.dev' }],
     creator: 'Tucker Craig',
@@ -40,21 +42,21 @@ export const metadata = {
         locale: 'en_US',
         url: 'https://trivrdy.com',
         siteName: 'trivrdy',
-        title: 'Play Jeopardy Free | Trivia Practice Game - trivrdy',
-        description: 'Master Jeopardy with 12,000+ real questions. Free online trivia practice with flashcards, game modes, and leaderboards.',
+        title: 'Free Jeopardy-Style Trivia Practice - trivrdy',
+        description,
         images: [
             {
                 url: '/og-image.png',
                 width: 1200,
                 height: 630,
-                alt: 'trivrdy - Free Jeopardy Practice Game with 12,000+ Questions',
+                alt: 'trivrdy - Practice original trivia clues',
             }
         ],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Play Jeopardy Free | Trivia Practice Game - trivrdy',
-        description: 'Master Jeopardy with 12,000+ real questions. Free online trivia practice with flashcards, game modes, and leaderboards.',
+        title: 'Free Jeopardy-Style Trivia Practice - trivrdy',
+        description,
         images: ['/og-image.png'],
         creator: '@btuckerc',
         site: '@btuckerc',
@@ -114,19 +116,11 @@ export default async function RootLayout({
         '@type': 'WebSite',
         name: 'trivrdy',
         url: baseUrl,
-        description: 'Master trivia with trivrdy\'s Jeopardy study platform. Play authentic questions, track progress, and compete on leaderboards.',
+        description,
         author: {
             '@type': 'Person',
             name: 'Tucker Craig',
             url: 'https://btuckerc.dev',
-        },
-        potentialAction: {
-            '@type': 'SearchAction',
-            target: {
-                '@type': 'EntryPoint',
-                urlTemplate: `${baseUrl}/practice/category?q={search_term_string}`,
-            },
-            'query-input': 'required name=search_term_string',
         },
     }
 
@@ -141,12 +135,7 @@ export default async function RootLayout({
             price: '0',
             priceCurrency: 'USD',
         },
-        aggregateRating: {
-            '@type': 'AggregateRating',
-            ratingValue: '4.8',
-            ratingCount: '1',
-        },
-        description: 'Master trivia with trivrdy\'s Jeopardy study platform. Play authentic questions, track progress, and compete on leaderboards.',
+        description,
         url: baseUrl,
         author: {
             '@type': 'Person',
@@ -220,7 +209,7 @@ export default async function RootLayout({
                                             </a>
                                         </p>
                                         <p className="text-slate-500 text-xs">
-                                            Real Jeopardy questions, real practice, real improvement.
+                                            Independent Jeopardy-style practice with original clues.
                                         </p>
                                     </div>
                                 </div>

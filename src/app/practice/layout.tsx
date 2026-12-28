@@ -3,7 +3,7 @@ import { JsonLd } from '@/components/JsonLd'
 
 export const metadata: Metadata = {
     title: 'Jeopardy Flashcards | Study Trivia Questions - trivrdy',
-    description: 'Study Jeopardy with interactive flashcards. Practice by category, Jeopardy round, or challenge yourself with Triple Stumpers. Track progress and master trivia with 12,000+ authentic questions.',
+    description: 'Study Jeopardy with interactive flashcards. Practice by category, Jeopardy round, or challenge yourself with Triple Stumpers. Practice with original trivia clues.',
     keywords: 'jeopardy flashcards, study jeopardy, jeopardy practice, trivia flashcards, jeopardy study tool, practice trivia questions, study trivia, jeopardy training',
     openGraph: {
         title: 'Jeopardy Flashcards | Study Trivia Questions - trivrdy',
